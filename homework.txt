@@ -1,0 +1,57 @@
+                                       The feature is Temporary Chats 
+
+User Stories:
+
+1-As a user I want to start Temporary chat so that the chat will be automatically deleted without any action from my side.
+
+Acceptance Criteria:
+
+- Given that I am a user, whenever I start a chat. Then two option must appear for me to pick whether I want the chat to be temporary or not. 
+
+- Given that I am a user, when the chat duration is finished. Then the chat must be deleted automatically.
+
+
+
+
+2- As a user I want to specify the time for each Temporary chat so that it will be deleted based on that time.
+
+Acceptance Criteria:
+
+- Given that I am a user, whenever I start a new temporary chat then the system should ask me about the duration I want for this chat.
+
+- Given that I am a user, whenever I start a temporary chat and I choose the duration then the duration should be in top of the chat so I know when this chat will end.
+
+
+
+
+
+3- As a user I want to be notified before the Temporary chat got deleted so that I can keep the important messages if I have.
+
+Acceptance Criteria:
+
+- Given that I am a user, when the chat time will end soon. then I should be notified within a notification.
+
+- Given that I am a user, when a notification appears. Then I should have the option to ignore or save the chat.
+
+
+
+
+
+4-As a user I want to be aware if the other user takes a screenshot so that I can keep my privacy.
+
+Acceptance Criteria:
+
+- Given that I am a user, when one party takes screenshot then both parties must be notified.
+
+- Given that I am a user, when a party takes a screenshot. then the time of the screenshot should be logged in the chat.
+
+
+
+
+5-As a user I want the ability to end the Temporary chat even before the time is end for that chat so that I have the option to delete the chat whenever I need.
+
+Acceptance Criteria:
+
+- Given that I am the chat owner, when that is opened by me. then I should see an end chat button in the top to end the chat anytime I want.
+
+-Given that I am a user, when the chat owner ends the chat. then both parties in the chat must receive a notification that the chat is ended.
